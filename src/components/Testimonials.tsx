@@ -18,43 +18,43 @@ const Testimonials = () => {
   const testimonials = [
     {
       id: 1,
-      name: 'Emma Richardson',
-      role: 'Celebrity Actress',
+      name: 'Dr. Jane Goodall',
+      role: 'Primatologist & Conservationist',
       image: '/api/placeholder/80/80',
       rating: 5,
-      quote: 'Alexandra has an incredible eye for capturing the essence of a moment. Her professionalism and artistic vision are unmatched. Every photo tells a story.',
+      quote: 'Marcus captures the soul of wildlife in a way that inspires real conservation action. His images tell stories that desperately need to be heard.',
     },
     {
       id: 2,
-      name: 'Marcus Chen',
-      role: 'Fortune 500 CEO',
+      name: 'David Attenborough',
+      role: 'BBC Natural History',
       image: '/api/placeholder/80/80',
       rating: 5,
-      quote: 'Working with Alexandra for our corporate events has been transformative. She delivers exceptional quality while maintaining the highest level of discretion.',
+      quote: 'Wildhart\'s expedition photography brings viewers face-to-face with nature\'s most incredible moments. His work is essential for wildlife conservation.',
     },
     {
       id: 3,
-      name: 'Isabella & James Thompson',
-      role: 'Luxury Wedding Clients',
+      name: 'Sarah Mitchell',
+      role: 'National Geographic Editor',
       image: '/api/placeholder/80/80',
       rating: 5,
-      quote: 'Our wedding photos are absolutely breathtaking. Alexandra captured every emotion and created memories we\'ll treasure forever. Truly a master of her craft.',
+      quote: 'Marcus has that rare ability to be in exactly the right place at the perfect moment. His wildlife photography is both technically excellent and emotionally powerful.',
     },
     {
       id: 4,
-      name: 'Sofia Martinez',
-      role: 'Fashion Designer',
+      name: 'Dr. Mark Thompson',
+      role: 'WWF Conservation Director',
       image: '/api/placeholder/80/80',
       rating: 5,
-      quote: 'Alexandra brought our fashion collection to life in ways we never imagined. Her creative direction and technical expertise resulted in magazine-worthy imagery.',
+      quote: 'The impact of Marcus\'s work on our conservation efforts cannot be overstated. His images have helped us protect countless species and habitats worldwide.',
     },
   ];
 
   const awards = [
-    { year: '2023', title: 'International Photography Awards - Gold' },
-    { year: '2022', title: 'Luxury Lifestyle Awards - Best Photographer' },
-    { year: '2021', title: 'Wedding Photography Association - Excellence Award' },
-    { year: '2020', title: 'Professional Photographers Society - Master' },
+    { year: '2023', title: 'Wildlife Photographer of the Year - Overall Winner' },
+    { year: '2022', title: 'BBC Wildlife Photography Awards - Mammals Category' },
+    { year: '2021', title: 'Conservation Photography Awards - Impact Award' },
+    { year: '2020', title: 'International Nature Photography - Gold Medal' },
   ];
 
   return (
@@ -68,11 +68,11 @@ const Testimonials = () => {
           transition={{ duration: 0.8 }}
         >
           <h2 className="font-playfair text-4xl md:text-5xl font-bold mb-6">
-            Client
-            <span className="text-gradient block">Testimonials</span>
+            Conservation
+            <span className="text-gradient block">Impact</span>
           </h2>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-            Hear from the clients who trust me to capture their most important moments
+            Voices from the conservation community on the power of wildlife photography
           </p>
         </motion.div>
 

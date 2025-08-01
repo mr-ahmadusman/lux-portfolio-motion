@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
-import { Quote, Camera, Award, Star } from 'lucide-react';
+import { Quote, Camera, Award, Globe } from 'lucide-react';
 import aboutPortrait from '../assets/about-portrait.jpg';
 
 const About = () => {
@@ -10,9 +10,9 @@ const About = () => {
   });
 
   const achievements = [
-    { icon: Award, number: '15+', label: 'International Awards' },
-    { icon: Camera, number: '500+', label: 'Luxury Shoots' },
-    { icon: Star, number: '10+', label: 'Years Experience' },
+    { icon: Award, number: '25+', label: 'Conservation Awards' },
+    { icon: Camera, number: '150+', label: 'Species Documented' },
+    { icon: Globe, number: '30+', label: 'Countries Explored' },
   ];
 
   return (
@@ -35,7 +35,7 @@ const About = () => {
             <div className="relative overflow-hidden rounded-2xl shadow-elegant">
               <motion.img
                 src={aboutPortrait}
-                alt="Alexandra Sterling"
+                alt="Marcus Wildhart"
                 className="w-full h-[600px] object-cover"
                 whileHover={{ scale: 1.05 }}
                 transition={{ duration: 0.6 }}
@@ -52,11 +52,11 @@ const About = () => {
             >
               <Quote className="w-8 h-8 text-primary mb-3" />
               <p className="text-sm italic text-foreground/80">
-                "Every photograph tells a story. My job is to make it extraordinary."
+                "Every species has a story. My mission is to tell it before it's too late."
               </p>
               <div className="mt-3 text-right">
                 <span className="text-primary font-playfair font-medium">
-                  - Alexandra Sterling
+                  - Marcus Wildhart
                 </span>
               </div>
             </motion.div>
@@ -76,8 +76,8 @@ const About = () => {
                 animate={inView ? { opacity: 1, y: 0 } : {}}
                 transition={{ duration: 0.6, delay: 0.5 }}
               >
-                Crafting Visual
-                <span className="text-gradient block">Stories</span>
+                Conservation Through
+                <span className="text-gradient block">Photography</span>
               </motion.h2>
 
               <motion.p
@@ -86,8 +86,8 @@ const About = () => {
                 animate={inView ? { opacity: 1, y: 0 } : {}}
                 transition={{ duration: 0.6, delay: 0.6 }}
               >
-                With over a decade of experience capturing the world's most exclusive events and portraits, 
-                I specialize in creating timeless imagery that reflects the essence of luxury and elegance.
+                With over 15 years documenting wildlife across six continents, I specialize in capturing 
+                the raw beauty and urgent stories of our planet's most endangered species.
               </motion.p>
 
               <motion.p
@@ -96,8 +96,8 @@ const About = () => {
                 animate={inView ? { opacity: 1, y: 0 } : {}}
                 transition={{ duration: 0.6, delay: 0.7 }}
               >
-                From intimate celebrity portraits to grand fashion shows, my work has been featured in 
-                Vogue, Harper's Bazaar, and countless luxury publications worldwide.
+                From the Amazon rainforest to the Arctic tundra, my work has been featured in 
+                National Geographic, BBC Wildlife, and leading conservation publications worldwide.
               </motion.p>
             </div>
 
@@ -139,10 +139,10 @@ const About = () => {
               transition={{ duration: 0.6, delay: 1.1 }}
             >
               <div className="font-playfair text-2xl text-primary mb-2">
-                Alexandra Sterling
+                Marcus Wildhart
               </div>
               <div className="text-muted-foreground">
-                VIP Photographer & Visual Storyteller
+                Wildlife Photographer & Conservation Advocate
               </div>
             </motion.div>
           </motion.div>

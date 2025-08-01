@@ -8,48 +8,49 @@ All colors MUST be HSL.
 
 @layer base {
   :root {
-    /* Luxury Photography Portfolio Color System */
-    --background: 0 0% 100%;
-    --foreground: 0 0% 5%;
+    /* Wildlife Photography Portfolio Color System */
+    --background: 120 25% 96%;
+    --foreground: 140 25% 15%;
 
-    --card: 0 0% 98%;
-    --card-foreground: 0 0% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 140 25% 15%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 0 0% 5%;
+    --popover-foreground: 140 25% 15%;
 
-    /* Luxury Gold Theme */
-    --primary: 45 100% 58%; /* Rich Gold */
-    --primary-foreground: 0 0% 5%;
-    --primary-glow: 45 100% 65%;
+    /* Nature Green Theme */
+    --primary: 142 35% 45%; /* Forest Green */
+    --primary-foreground: 0 0% 98%;
+    --primary-glow: 120 40% 55%;
 
-    --secondary: 0 0% 15%; /* Charcoal */
-    --secondary-foreground: 0 0% 95%;
+    --secondary: 120 15% 92%; /* Light Nature */
+    --secondary-foreground: 140 25% 20%;
 
-    --muted: 0 0% 96%;
-    --muted-foreground: 0 0% 45%;
+    --muted: 120 15% 92%;
+    --muted-foreground: 140 15% 45%;
 
-    --accent: 45 100% 58%;
-    --accent-foreground: 0 0% 5%;
+    --accent: 35 85% 55%; /* Earth Orange */
+    --accent-foreground: 0 0% 98%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
 
-    --border: 0 0% 90%;
-    --input: 0 0% 95%;
-    --ring: 45 100% 58%;
+    --border: 120 20% 88%;
+    --input: 120 20% 88%;
+    --ring: 142 35% 45%;
 
     --radius: 0.75rem;
 
-    /* Luxury Gradients */
-    --gradient-luxury: linear-gradient(135deg, hsl(45 100% 58%), hsl(45 100% 65%));
-    --gradient-dark: linear-gradient(135deg, hsl(0 0% 8%), hsl(0 0% 15%));
-    --gradient-subtle: linear-gradient(180deg, hsl(0 0% 100%), hsl(0 0% 98%));
+    /* Nature Gradients */
+    --gradient-nature: linear-gradient(135deg, hsl(142 35% 45%), hsl(120 40% 55%));
+    --gradient-earth: linear-gradient(135deg, hsl(35 85% 55%), hsl(25 75% 45%));
+    --gradient-forest: linear-gradient(180deg, hsl(140 30% 25%), hsl(120 40% 35%));
+    --gradient-subtle: linear-gradient(180deg, hsl(120 25% 96%), hsl(120 15% 92%));
 
     /* Shadows */
-    --shadow-luxury: 0 25px 50px -12px hsl(45 100% 58% / 0.3);
-    --shadow-soft: 0 10px 30px -10px hsl(0 0% 0% / 0.1);
-    --shadow-elegant: 0 20px 40px -15px hsl(0 0% 0% / 0.15);
+    --shadow-nature: 0 25px 50px -12px hsl(142 35% 45% / 0.25);
+    --shadow-soft: 0 10px 30px -10px hsl(140 25% 40% / 0.1);
+    --shadow-elegant: 0 20px 40px -15px hsl(142 35% 45% / 0.2);
 
     /* Animations */
     --transition-smooth: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
@@ -67,43 +68,44 @@ All colors MUST be HSL.
   }
 
   .dark {
-    /* Dark Mode Luxury Theme */
-    --background: 0 0% 8%;
-    --foreground: 0 0% 95%;
+    /* Dark Mode Wildlife Theme */
+    --background: 140 25% 8%;
+    --foreground: 120 25% 95%;
 
-    --card: 0 0% 10%;
-    --card-foreground: 0 0% 95%;
+    --card: 140 20% 10%;
+    --card-foreground: 120 25% 95%;
 
-    --popover: 0 0% 8%;
-    --popover-foreground: 0 0% 95%;
+    --popover: 140 20% 10%;
+    --popover-foreground: 120 25% 95%;
 
-    --primary: 45 100% 65%; /* Brighter gold for dark mode */
-    --primary-foreground: 0 0% 8%;
-    --primary-glow: 45 100% 70%;
+    --primary: 142 35% 55%; /* Brighter green for dark mode */
+    --primary-foreground: 140 25% 10%;
+    --primary-glow: 120 40% 65%;
 
-    --secondary: 0 0% 85%;
-    --secondary-foreground: 0 0% 15%;
+    --secondary: 140 20% 15%;
+    --secondary-foreground: 120 25% 85%;
 
-    --muted: 0 0% 15%;
-    --muted-foreground: 0 0% 65%;
+    --muted: 140 20% 15%;
+    --muted-foreground: 140 15% 65%;
 
-    --accent: 45 100% 65%;
-    --accent-foreground: 0 0% 8%;
+    --accent: 35 85% 65%;
+    --accent-foreground: 140 25% 10%;
 
     --destructive: 0 62.8% 50%;
     --destructive-foreground: 0 0% 95%;
 
-    --border: 0 0% 20%;
-    --input: 0 0% 15%;
-    --ring: 45 100% 65%;
+    --border: 140 20% 20%;
+    --input: 140 20% 20%;
+    --ring: 142 35% 55%;
 
     /* Dark Mode Gradients */
-    --gradient-luxury: linear-gradient(135deg, hsl(45 100% 65%), hsl(45 100% 70%));
-    --gradient-dark: linear-gradient(135deg, hsl(0 0% 5%), hsl(0 0% 12%));
-    --gradient-subtle: linear-gradient(180deg, hsl(0 0% 8%), hsl(0 0% 10%));
+    --gradient-nature: linear-gradient(135deg, hsl(142 35% 55%), hsl(120 40% 65%));
+    --gradient-earth: linear-gradient(135deg, hsl(35 85% 65%), hsl(25 75% 55%));
+    --gradient-forest: linear-gradient(180deg, hsl(140 30% 15%), hsl(120 40% 25%));
+    --gradient-subtle: linear-gradient(180deg, hsl(140 25% 8%), hsl(140 20% 10%));
 
     /* Dark Mode Shadows */
-    --shadow-luxury: 0 25px 50px -12px hsl(45 100% 65% / 0.4);
+    --shadow-nature: 0 25px 50px -12px hsl(142 35% 55% / 0.3);
     --shadow-soft: 0 10px 30px -10px hsl(0 0% 0% / 0.5);
     --shadow-elegant: 0 20px 40px -15px hsl(0 0% 0% / 0.7);
 
@@ -173,24 +175,34 @@ All colors MUST be HSL.
     animation: scaleIn 0.5s ease-out;
   }
 
-  /* Luxury Button Styles */
-  .btn-luxury {
+  /* Nature Button Styles */
+  .btn-expedition {
     @apply relative overflow-hidden bg-gradient-to-r from-primary to-primary-glow text-primary-foreground px-8 py-4 rounded-lg font-medium transition-all duration-300;
-    box-shadow: var(--shadow-luxury);
+    box-shadow: var(--shadow-nature);
   }
 
-  .btn-luxury:hover {
+  .btn-expedition:hover {
     @apply scale-105;
     box-shadow: var(--shadow-elegant);
   }
 
-  .btn-luxury::before {
+  .btn-expedition::before {
     content: '';
     @apply absolute inset-0 bg-gradient-to-r from-primary-glow to-primary opacity-0 transition-opacity duration-300;
   }
 
-  .btn-luxury:hover::before {
+  .btn-expedition:hover::before {
     @apply opacity-100;
+  }
+
+  .btn-earth {
+    @apply relative overflow-hidden bg-gradient-to-r from-accent to-orange-500 text-accent-foreground px-6 py-3 rounded-lg font-medium transition-all duration-300;
+    box-shadow: var(--shadow-soft);
+  }
+
+  .btn-earth:hover {
+    @apply scale-105;
+    box-shadow: var(--shadow-nature);
   }
 
   /* Parallax Container */

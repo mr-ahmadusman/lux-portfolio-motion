@@ -70,10 +70,10 @@ const PortfolioPage = () => {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6 }}
               >
-                Alexandra Sterling
+                Marcus Wildhart
               </motion.div>
               <motion.div
-                className="w-32 h-1 bg-gradient-luxury rounded-full mx-auto"
+                className="w-32 h-1 bg-gradient-nature rounded-full mx-auto"
                 initial={{ scaleX: 0 }}
                 animate={{ scaleX: 1 }}
                 transition={{ duration: 1.5, ease: "easeInOut" }}
@@ -84,7 +84,7 @@ const PortfolioPage = () => {
                 animate={{ opacity: 1 }}
                 transition={{ duration: 0.6, delay: 0.5 }}
               >
-                Luxury Photography Portfolio
+                Wildlife Conservation Photography
               </motion.p>
             </div>
           </motion.div>
@@ -114,16 +114,16 @@ const PortfolioPage = () => {
             <div className="grid md:grid-cols-3 gap-8 items-center">
               <div>
                 <div className="font-playfair text-2xl font-bold text-gradient mb-2">
-                  Alexandra Sterling
+                  Marcus Wildhart
                 </div>
                 <p className="text-muted-foreground">
-                  VIP Photographer & Visual Storyteller
+                  Wildlife Photographer & Conservation Advocate
                 </p>
               </div>
               
               <div className="text-center">
                 <p className="text-sm text-muted-foreground">
-                  © 2024 Alexandra Sterling Photography. All rights reserved.
+                  © 2024 Marcus Wildhart Photography. All rights reserved.
                 </p>
               </div>
 

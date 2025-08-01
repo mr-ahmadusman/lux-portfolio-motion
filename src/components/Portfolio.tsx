@@ -20,53 +20,59 @@ const Portfolio = () => {
     {
       id: 1,
       image: portfolio1,
-      title: 'Fashion Editorial',
-      category: 'fashion',
-      description: 'Luxury fashion shoot for Vogue Magazine',
+      title: 'Bengal Tiger',
+      category: 'safari',
+      description: 'Majestic predator in natural habitat, India',
+      location: 'Bandhavgarh National Park',
     },
     {
       id: 2,
       image: portfolio2,
-      title: 'Wedding Portrait',
-      category: 'wedding',
-      description: 'Intimate ceremony at Villa San Martino',
+      title: 'Arctic Polar Bear',
+      category: 'polar',
+      description: 'Surviving climate change in the Arctic',
+      location: 'Svalbard, Norway',
     },
     {
       id: 3,
       image: portfolio3,
-      title: 'Corporate Event',
-      category: 'events',
-      description: 'Annual gala for Fortune 500 company',
+      title: 'Elephant Migration',
+      category: 'safari',
+      description: 'Annual river crossing expedition',
+      location: 'Masai Mara, Kenya',
     },
     {
       id: 4,
       image: portfolio4,
-      title: 'Celebrity Portrait',
-      category: 'portrait',
-      description: 'Studio session with A-list celebrity',
+      title: 'Tropical Bird',
+      category: 'jungle',
+      description: 'Rare species in rainforest canopy',
+      location: 'Amazon Rainforest',
     },
     {
       id: 5,
       image: portfolio1,
-      title: 'Luxury Campaign',
-      category: 'fashion',
-      description: 'Brand campaign for luxury jewelry',
+      title: 'Big Cat Hunt',
+      category: 'safari',
+      description: 'Capturing the essence of wild predators',
+      location: 'Serengeti, Tanzania',
     },
     {
       id: 6,
-      image: portfolio3,
-      title: 'Red Carpet Event',
-      category: 'events',
-      description: 'Film premiere coverage',
+      image: portfolio2,
+      title: 'Ice Kingdom',
+      category: 'polar',
+      description: 'Life at the edge of the world',
+      location: 'Antarctica',
     },
   ];
 
   const filters = [
-    { id: 'all', label: 'All Work' },
-    { id: 'fashion', label: 'Fashion' },
-    { id: 'portrait', label: 'Portraits' },
-    { id: 'wedding', label: 'Weddings' },
-    { id: 'events', label: 'Events' },
+    { id: 'all', label: 'All Expeditions' },
+    { id: 'safari', label: 'African Safari' },
+    { id: 'polar', label: 'Polar Regions' },
+    { id: 'jungle', label: 'Rainforest' },
+    { id: 'marine', label: 'Marine Life' },
   ];
 
   const filteredItems = activeFilter === 'all' 
@@ -84,12 +90,12 @@ const Portfolio = () => {
           transition={{ duration: 0.8 }}
         >
           <h2 className="font-playfair text-4xl md:text-5xl font-bold mb-6">
-            Portfolio
-            <span className="text-gradient block">Showcase</span>
+            Wildlife
+            <span className="text-gradient block">Expeditions</span>
           </h2>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-            A curated selection of my finest work, showcasing the artistry and emotion 
-            captured in every frame.
+            Journey through diverse ecosystems and witness the raw beauty of wildlife
+            in their natural habitats across the globe.
           </p>
         </motion.div>
 
@@ -150,8 +156,11 @@ const Portfolio = () => {
                     <h3 className="font-playfair text-xl font-semibold mb-2">
                       {item.title}
                     </h3>
-                    <p className="text-sm text-white/80 mb-4">
+                    <p className="text-sm text-white/80 mb-2">
                       {item.description}
+                    </p>
+                    <p className="text-xs text-white/60 mb-4">
+                      📍 {item.location}
                     </p>
                     
                     <motion.button

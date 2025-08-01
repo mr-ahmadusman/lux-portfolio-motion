@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
-import { Camera, Users, Heart, Briefcase, Film, Star } from 'lucide-react';
+import { Camera, Binoculars, TreePine, Waves, Mountain, Users } from 'lucide-react';
 
 const Services = () => {
   const [ref, inView] = useInView({
@@ -10,45 +10,45 @@ const Services = () => {
 
   const services = [
     {
+      icon: Binoculars,
+      title: 'African Safari',
+      description: 'Join expeditions through East and Southern Africa to document the Big Five',
+      features: ['14-Day Expedition', 'Expert Guides', 'Professional Equipment'],
+      price: 'From $8,500',
+    },
+    {
+      icon: Mountain,
+      title: 'Arctic Expeditions',
+      description: 'Photograph polar bears, arctic foxes, and stunning ice landscapes',
+      features: ['Cold Weather Gear', 'Zodiac Boat Access', 'Aurora Photography'],
+      price: 'From $12,000',
+    },
+    {
+      icon: TreePine,
+      title: 'Rainforest Adventures',
+      description: 'Explore the Amazon and capture exotic birds, primates, and jungle life',
+      features: ['Canopy Access', 'Night Photography', 'Indigenous Guides'],
+      price: 'From $6,500',
+    },
+    {
+      icon: Waves,
+      title: 'Marine Wildlife',
+      description: 'Underwater and coastal photography of whales, dolphins, and sea life',
+      features: ['Diving Equipment', 'Underwater Housing', 'Marine Biologist'],
+      price: 'From $9,000',
+    },
+    {
       icon: Camera,
-      title: 'Portrait Photography',
-      description: 'Luxury portrait sessions for executives, celebrities, and VIPs',
-      features: ['Studio & Location', 'Professional Styling', 'Retouching Included'],
-      price: 'From $2,500',
-    },
-    {
-      icon: Heart,
-      title: 'Wedding Photography',
-      description: 'Capturing your most precious moments with cinematic elegance',
-      features: ['Full Day Coverage', 'Engagement Session', 'Premium Album'],
-      price: 'From $8,000',
-    },
-    {
-      icon: Briefcase,
-      title: 'Corporate Events',
-      description: 'Professional event coverage for galas, conferences, and launches',
-      features: ['Multi-photographer', 'Same-day Editing', 'Brand Compliance'],
+      title: 'Photography Workshops',
+      description: 'Learn wildlife photography techniques in spectacular locations',
+      features: ['Small Groups', 'Hands-on Training', 'Image Review Sessions'],
       price: 'From $3,500',
     },
     {
       icon: Users,
-      title: 'Fashion Shoots',
-      description: 'High-end fashion photography for brands and publications',
-      features: ['Creative Direction', 'Team Coordination', 'Rights Management'],
-      price: 'From $5,000',
-    },
-    {
-      icon: Film,
-      title: 'Video Production',
-      description: 'Cinematic video content and behind-the-scenes documentation',
-      features: ['4K Recording', 'Professional Edit', 'Color Grading'],
-      price: 'From $4,000',
-    },
-    {
-      icon: Star,
-      title: 'VIP Packages',
-      description: 'Comprehensive photography services for exclusive clientele',
-      features: ['24/7 Availability', 'Global Travel', 'Complete Discretion'],
+      title: 'Private Expeditions',
+      description: 'Customized wildlife photography adventures for individuals or groups',
+      features: ['Custom Itinerary', 'Private Guide', 'Luxury Accommodations'],
       price: 'Custom Quote',
     },
   ];
@@ -64,11 +64,11 @@ const Services = () => {
           transition={{ duration: 0.8 }}
         >
           <h2 className="font-playfair text-4xl md:text-5xl font-bold mb-6">
-            Luxury
-            <span className="text-gradient block">Services</span>
+            Wildlife
+            <span className="text-gradient block">Expeditions</span>
           </h2>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-            Bespoke photography services tailored to your unique vision and requirements
+            Join me on incredible journeys to photograph the world's most extraordinary wildlife
           </p>
         </motion.div>
 
@@ -150,18 +150,18 @@ const Services = () => {
         >
           <div className="max-w-2xl mx-auto">
             <h3 className="font-playfair text-3xl font-semibold mb-4">
-              Ready to Create Something Extraordinary?
+              Ready for Your Next Adventure?
             </h3>
             <p className="text-muted-foreground mb-8">
-              Let's discuss your vision and create a bespoke photography experience that exceeds expectations.
+              Join me in documenting the world's most incredible wildlife. Let's create unforgettable memories together.
             </p>
             <motion.button
-              className="btn-luxury"
+              className="btn-expedition"
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
               data-cursor="hover"
             >
-              <span className="relative z-10">Schedule Consultation</span>
+              <span className="relative z-10">Book Your Expedition</span>
             </motion.button>
           </div>
         </motion.div>

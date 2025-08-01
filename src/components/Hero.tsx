@@ -40,9 +40,9 @@ const Hero = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.5 }}
           >
-            Capturing
-            <span className="text-gradient block">Extraordinary</span>
-            Moments
+            Wild
+            <span className="text-gradient block">Expeditions</span>
+            Captured
           </motion.h1>
 
           <motion.p
@@ -51,7 +51,7 @@ const Hero = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.7 }}
           >
-            VIP Photographer specializing in luxury portraits, exclusive events, and cinematic storytelling
+            Conservation photographer documenting wildlife, biodiversity, and the untamed beauty of our planet
           </motion.p>
 
           <motion.div
@@ -61,12 +61,12 @@ const Hero = () => {
             transition={{ duration: 0.8, delay: 0.9 }}
           >
             <motion.button
-              className="btn-luxury group relative z-10"
+              className="btn-expedition group relative z-10"
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
               data-cursor="hover"
             >
-              <span className="relative z-10">View Portfolio</span>
+              <span className="relative z-10">View Expeditions</span>
             </motion.button>
 
             <motion.button
@@ -75,7 +75,7 @@ const Hero = () => {
               whileTap={{ scale: 0.95 }}
               data-cursor="hover"
             >
-              Book Session
+              Join Expedition
             </motion.button>
           </motion.div>
 
@@ -90,22 +90,22 @@ const Hero = () => {
               <div className="flex justify-center mb-2">
                 <Camera className="w-6 h-6 text-primary" />
               </div>
-              <div className="text-2xl font-bold">500+</div>
-              <div className="text-sm text-white/70">Shoots</div>
+              <div className="text-2xl font-bold">150+</div>
+              <div className="text-sm text-white/70">Species</div>
             </div>
             <div className="text-center">
               <div className="flex justify-center mb-2">
                 <Award className="w-6 h-6 text-primary" />
               </div>
-              <div className="text-2xl font-bold">15+</div>
-              <div className="text-sm text-white/70">Awards</div>
+              <div className="text-2xl font-bold">25+</div>
+              <div className="text-sm text-white/70">Expeditions</div>
             </div>
             <div className="text-center">
               <div className="flex justify-center mb-2">
                 <Users className="w-6 h-6 text-primary" />
               </div>
-              <div className="text-2xl font-bold">200+</div>
-              <div className="text-sm text-white/70">VIP Clients</div>
+              <div className="text-2xl font-bold">12+</div>
+              <div className="text-sm text-white/70">Conservation Projects</div>
             </div>
           </motion.div>
         </motion.div>
