@@ -10,6 +10,7 @@ import Hero from '../components/Hero';
 import About from '../components/About';
 import Portfolio from '../components/Portfolio';
 import WildlifeMotion from '../components/WildlifeMotion';
+import WildlifeStories from '../components/WildlifeStories';
 import Services from '../components/Services';
 import ConservationImpact from '../components/ConservationImpact';
 import GearShowcase from '../components/GearShowcase';
@@ -108,6 +109,7 @@ const PortfolioPage = () => {
           <About />
           <Portfolio />
           <WildlifeMotion />
+          <WildlifeStories />
           <ConservationImpact />
           <Services />
           <GearShowcase />

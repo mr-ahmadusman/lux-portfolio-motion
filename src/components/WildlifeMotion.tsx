@@ -1,11 +1,14 @@
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { useState, useEffect, useRef } from 'react';
-import { Play, Pause, Volume2 } from 'lucide-react';
+import { Play, Pause, Volume2, X } from 'lucide-react';
+import { Dialog, DialogContent, DialogOverlay } from './ui/dialog';
 import wildlifeMotionBg from '../assets/wildlife-motion-bg.jpg';
 
 const WildlifeMotion = () => {
   const [isPlaying, setIsPlaying] = useState(false);
   const [currentVideo, setCurrentVideo] = useState(0);
+  const [isModalOpen, setIsModalOpen] = useState(false);
+  const [selectedVideo, setSelectedVideo] = useState(0);
   const containerRef = useRef<HTMLDivElement>(null);
   
   const { scrollYProgress } = useScroll({
@@ -21,21 +24,29 @@ const WildlifeMotion = () => {
       title: "Predators in Action",
       description: "Witness the raw power and grace of nature's apex predators",
       duration: "2:34",
-      views: "1.2M"
+      views: "1.2M",
+      videoUrl: "https://www.youtube.com/embed/K0QHw7iy9eY"
     },
     {
       title: "Migration Spectacle", 
       description: "Follow the incredible journey of wildlife migrations",
       duration: "3:45",
-      views: "850K"
+      views: "850K",
+      videoUrl: "https://www.youtube.com/embed/LmVAhVX5yhk"
     },
     {
       title: "Underwater Wonders",
       description: "Dive deep into marine wildlife behavior",
       duration: "4:12",
-      views: "2.1M"
+      views: "2.1M",
+      videoUrl: "https://www.youtube.com/embed/uQITWbAaDx0"
     }
   ];
+
+  const handleVideoClick = (index: number) => {
+    setSelectedVideo(index);
+    setIsModalOpen(true);
+  };
 
   const textVariants = {
     hidden: { opacity: 0, y: 50 },
@@ -137,7 +148,7 @@ const WildlifeMotion = () => {
                 rotateY: 5,
                 transition: { duration: 0.3 }
               }}
-              onClick={() => setCurrentVideo(index)}
+              onClick={() => handleVideoClick(index)}
               data-cursor="hover"
             >
               {/* Video Preview Card */}
@@ -237,6 +248,39 @@ const WildlifeMotion = () => {
           </motion.button>
         </motion.div>
       </motion.div>
+
+      {/* Video Modal */}
+      <Dialog open={isModalOpen} onOpenChange={setIsModalOpen}>
+        <DialogContent className="max-w-4xl w-full p-0 bg-black border-none">
+          <div className="relative aspect-video w-full">
+            <button
+              onClick={() => setIsModalOpen(false)}
+              className="absolute top-4 right-4 z-50 bg-black/50 hover:bg-black/70 text-white rounded-full p-2 transition-colors"
+            >
+              <X className="w-6 h-6" />
+            </button>
+            <iframe
+              src={videoCategories[selectedVideo]?.videoUrl}
+              title={videoCategories[selectedVideo]?.title}
+              className="w-full h-full rounded-lg"
+              allowFullScreen
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            />
+          </div>
+          <div className="p-6 bg-background">
+            <h3 className="text-2xl font-bold text-foreground mb-2">
+              {videoCategories[selectedVideo]?.title}
+            </h3>
+            <p className="text-muted-foreground mb-4">
+              {videoCategories[selectedVideo]?.description}
+            </p>
+            <div className="flex items-center justify-between text-sm text-muted-foreground">
+              <span>{videoCategories[selectedVideo]?.views} views</span>
+              <span>Duration: {videoCategories[selectedVideo]?.duration}</span>
+            </div>
+          </div>
+        </DialogContent>
+      </Dialog>
     </section>
   );
 };
