@@ -9,7 +9,11 @@ import Header from '../components/Header';
 import Hero from '../components/Hero';
 import About from '../components/About';
 import Portfolio from '../components/Portfolio';
+import WildlifeMotion from '../components/WildlifeMotion';
 import Services from '../components/Services';
+import ConservationImpact from '../components/ConservationImpact';
+import GearShowcase from '../components/GearShowcase';
+import ExpeditionTimeline from '../components/ExpeditionTimeline';
 import Testimonials from '../components/Testimonials';
 import Contact from '../components/Contact';
 
@@ -103,7 +107,11 @@ const PortfolioPage = () => {
           <Hero />
           <About />
           <Portfolio />
+          <WildlifeMotion />
+          <ConservationImpact />
           <Services />
+          <GearShowcase />
+          <ExpeditionTimeline />
           <Testimonials />
           <Contact />
         </main>

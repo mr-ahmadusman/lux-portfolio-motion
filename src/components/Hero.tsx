@@ -34,16 +34,39 @@ const Hero = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.3 }}
         >
-          <motion.h1
-            className="font-playfair text-5xl md:text-7xl lg:text-8xl font-bold text-white mb-6"
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.5 }}
-          >
-            Wild
-            <span className="text-gradient block">Expeditions</span>
-            Captured
-          </motion.h1>
+          <div className="font-playfair text-5xl md:text-7xl lg:text-8xl font-bold text-white mb-6 overflow-hidden">
+            {["Wild", "Expeditions", "Captured"].map((word, wordIndex) => (
+              <div key={wordIndex} className={wordIndex === 1 ? "text-gradient" : ""}>
+                {word.split('').map((char, charIndex) => (
+                  <motion.span
+                    key={charIndex}
+                    className="inline-block"
+                    initial={{ 
+                      opacity: 0, 
+                      y: 100, 
+                      rotateX: -90,
+                      rotateY: wordIndex === 1 ? 180 : 0
+                    }}
+                    animate={{ 
+                      opacity: 1, 
+                      y: 0, 
+                      rotateX: 0,
+                      rotateY: 0
+                    }}
+                    transition={{ 
+                      delay: (wordIndex * word.length + charIndex) * 0.1 + 0.5,
+                      duration: 0.8,
+                      type: "spring",
+                      stiffness: 100
+                    }}
+                    style={{ transformOrigin: "bottom center" }}
+                  >
+                    {char === ' ' ? '\u00A0' : char}
+                  </motion.span>
+                ))}
+              </div>
+            ))}
+          </div>
 
           <motion.p
             className="text-xl md:text-2xl text-white/90 mb-8 font-light leading-relaxed"
