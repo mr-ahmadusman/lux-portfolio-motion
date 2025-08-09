@@ -15,6 +15,7 @@ import Services from '../components/Services';
 import ConservationImpact from '../components/ConservationImpact';
 import GearShowcase from '../components/GearShowcase';
 import ExpeditionTimeline from '../components/ExpeditionTimeline';
+import Awards from '../components/Awards';
 import Testimonials from '../components/Testimonials';
 import Contact from '../components/Contact';
 
@@ -114,50 +115,111 @@ const PortfolioPage = () => {
           <Services />
           <GearShowcase />
           <ExpeditionTimeline />
+          <Awards />
           <Testimonials />
           <Contact />
         </main>
 
         {/* Footer */}
-        <footer className="py-12 bg-secondary text-secondary-foreground">
+        <footer className="bg-secondary text-secondary-foreground">
           <div className="container mx-auto px-6">
-            <div className="grid md:grid-cols-3 gap-8 items-center">
-              <div>
-                <div className="font-playfair text-2xl font-bold text-gradient mb-2">
+            {/* Main Footer Content */}
+            <div className="py-16 grid md:grid-cols-4 gap-8">
+              {/* Brand & Bio */}
+              <div className="md:col-span-2">
+                <div className="font-playfair text-3xl font-bold text-gradient mb-4">
                   Marcus Wildhart
                 </div>
-                <p className="text-muted-foreground">
-                  Wildlife Photographer & Conservation Advocate
+                <p className="text-muted-foreground mb-6 max-w-md">
+                  Award-winning wildlife photographer and conservation advocate, dedicated to capturing 
+                  the beauty of our planet's most vulnerable species and ecosystems.
                 </p>
-              </div>
-              
-              <div className="text-center">
-                <p className="text-sm text-muted-foreground">
-                  © 2024 Marcus Wildhart Photography. All rights reserved.
-                </p>
+                <div className="flex space-x-6">
+                  <a 
+                    href="#" 
+                    className="text-muted-foreground hover:text-primary transition-colors duration-300 font-medium"
+                    data-cursor="hover"
+                  >
+                    Instagram
+                  </a>
+                  <a 
+                    href="#" 
+                    className="text-muted-foreground hover:text-primary transition-colors duration-300 font-medium"
+                    data-cursor="hover"
+                  >
+                    National Geographic
+                  </a>
+                  <a 
+                    href="#" 
+                    className="text-muted-foreground hover:text-primary transition-colors duration-300 font-medium"
+                    data-cursor="hover"
+                  >
+                    LinkedIn
+                  </a>
+                </div>
               </div>
 
-              <div className="flex justify-end space-x-6">
-                <a 
-                  href="#" 
-                  className="text-muted-foreground hover:text-primary transition-colors duration-300"
-                  data-cursor="hover"
-                >
-                  Instagram
+              {/* Quick Links */}
+              <div>
+                <h4 className="font-semibold text-foreground mb-4">Explore</h4>
+                <ul className="space-y-2">
+                  <li>
+                    <a href="#portfolio" className="text-muted-foreground hover:text-primary transition-colors duration-300">
+                      Portfolio
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#expeditions" className="text-muted-foreground hover:text-primary transition-colors duration-300">
+                      Expeditions
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#conservation" className="text-muted-foreground hover:text-primary transition-colors duration-300">
+                      Conservation
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#workshops" className="text-muted-foreground hover:text-primary transition-colors duration-300">
+                      Workshops
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#contact" className="text-muted-foreground hover:text-primary transition-colors duration-300">
+                      Contact
+                    </a>
+                  </li>
+                </ul>
+              </div>
+
+              {/* Contact Info */}
+              <div>
+                <h4 className="font-semibold text-foreground mb-4">Contact</h4>
+                <div className="space-y-2 text-muted-foreground">
+                  <p>hello@marcuswildhart.com</p>
+                  <p>+1 (555) 123-4567</p>
+                  <p className="pt-2">
+                    Available for expeditions,<br />
+                    workshops, and conservation<br />
+                    photography projects worldwide.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            {/* Bottom Bar */}
+            <div className="py-6 border-t border-border flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
+              <div className="text-sm text-muted-foreground">
+                © 2024 Marcus Wildhart Photography. All rights reserved.
+              </div>
+              <div className="flex space-x-6 text-sm">
+                <a href="#" className="text-muted-foreground hover:text-primary transition-colors duration-300">
+                  Privacy Policy
                 </a>
-                <a 
-                  href="#" 
-                  className="text-muted-foreground hover:text-primary transition-colors duration-300"
-                  data-cursor="hover"
-                >
-                  Behance
+                <a href="#" className="text-muted-foreground hover:text-primary transition-colors duration-300">
+                  Terms of Service
                 </a>
-                <a 
-                  href="#" 
-                  className="text-muted-foreground hover:text-primary transition-colors duration-300"
-                  data-cursor="hover"
-                >
-                  LinkedIn
+                <a href="#" className="text-muted-foreground hover:text-primary transition-colors duration-300">
+                  Conservation Partners
                 </a>
               </div>
             </div>
